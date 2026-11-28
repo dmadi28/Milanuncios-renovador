@@ -2,8 +2,6 @@
 
 Userscript para Tampermonkey que **renueva automáticamente tus anuncios de Milanuncios** desde la página "Mis anuncios", sin tener que abrir el menú de cada uno.
 
-Creado por **David Maestre Díaz**.
-
 > ⚠️ **Aviso importante**
 > Este proyecto es independiente y **no está afiliado, respaldado ni patrocinado por Milanuncios**. Automatizar acciones en una web puede ir contra sus términos de uso y podría llevar a que limiten o suspendan tu cuenta. Úsalo bajo tu propia responsabilidad y con moderación. El script no intenta saltarse captchas ni sistemas anti-bot: si aparece uno, se detiene.
 
