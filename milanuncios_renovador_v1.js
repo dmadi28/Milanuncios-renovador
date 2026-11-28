@@ -2,12 +2,16 @@
 // @name         Milanuncios - Renovador
 // @name:es      Milanuncios - Renovador
 // @name:en      Milanuncios - Ad Renewer
-// @namespace    https://github.com/
+// @namespace    https://github.com/dmadi28/Milanuncios-renovador
 // @version      1.0
 // @author       David Maestre Díaz
 // @license      MIT
 // @description  Renueva en ciclo los anuncios más antiguos (última página) con panel, estadísticas, historial, programación diaria y más
 // @description:en  Cyclically renews your oldest Milanuncios ads (last page) with a panel, stats, history, daily scheduling and more
+// @homepageURL  https://github.com/dmadi28/Milanuncios-renovador
+// @supportURL   https://github.com/dmadi28/Milanuncios-renovador/issues
+// @updateURL    https://raw.githubusercontent.com/dmadi28/Milanuncios-renovador/main/milanuncios_renovador_v1.js
+// @downloadURL  https://raw.githubusercontent.com/dmadi28/Milanuncios-renovador/main/milanuncios_renovador_v1.js
 // @match        https://www.milanuncios.com/mis-anuncios*
 // @grant        none
 // ==/UserScript==
